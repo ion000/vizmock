@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 入り口のリポジトリ（vizmock）のページと、サイトマップを持たないサイト（表面粗さの決め方） -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://vizmock.com/</loc></url>
+  <url><loc>https://vizmock.com/profile/</loc></url>
+  <url><loc>https://vizmock.com/contact/</loc></url>
+  <url><loc>https://vizmock.com/arasa/</loc></url>
+</urlset>

@@ -1,0 +1,62 @@
+/* vizmock  © 2026 Kazuki Suzawa. All rights reserved. */
+/* 図鑑（kikakousa）の style.css から、このリポジトリのページで使うルールだけを写したもの */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1215);--ink:light-dark(#15181c,#e7eaee);--mute:light-dark(#5a626c,#9aa3ad);--rule:light-dark(#d5d9de,#2c333b);--part:light-dark(#e9ecf0,#232a32);--feat:light-dark(#1450d8,#6e9bff);--zone:light-dark(#e2401c,#ff6c47);--zt:color-mix(in srgb,var(--zone) 20%,transparent);--band:light-dark(#1450d8,#0c2e7a);--soft:light-dark(#f3f5f8,#161b21);--c2:light-dark(#0b8f80,#3fd1bf);--c3:light-dark(#8a3ffc,#b98cff)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+header.band{background:var(--band);color:#fff;padding-bottom:24px}
+h1{font-weight:900;font-size:clamp(30px,4.4vw,48px);line-height:1.1;letter-spacing:-.01em;margin:0 0 10px;text-wrap:balance}
+header p{margin:0;max-width:44em;opacity:.92}
+nav.scroll{display:flex;gap:6px;overflow-x:auto;margin-top:18px}
+nav a{flex:none;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.45);border-radius:99px;padding:8px 14px;font-size:14px}
+nav a:hover,nav a:focus-visible{background:rgba(255,255,255,.16)}
+h2{font-weight:900;font-size:clamp(26px,3vw,34px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+h3{font-size:14px;font-weight:700;color:var(--mute);margin:14px 0 6px}
+:focus-visible{outline:3px solid var(--zone);outline-offset:2px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--feat);cursor:pointer}
+svg text{font-size:14px;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round;font-family:inherit}
+.alt{background:var(--soft);border-block:1px solid var(--rule)}
+.scroll{overflow-x:auto}
+footer{font-size:14px;color:var(--mute)}
+nav a.pg{background:#fff;color:var(--band);border-color:#fff;font-weight:700}
+[hidden]{display:none!important}
+.mlist2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(18em,100%),1fr));gap:16px;margin-top:24px}
+.mlist2>div{border-top:3px solid var(--zone);padding-top:8px}
+.mlist2 b{display:block;margin-bottom:2px}
+.gnav{background:color-mix(in srgb,var(--band) 72%,#000);color:#fff;padding-inline:max(5vw,16px)}
+.gnav .in{display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap;min-height:56px}
+.gbrand{color:#fff;text-decoration:none;font-weight:900;font-size:16px;white-space:nowrap}
+.gtabs{display:flex;gap:4px;flex:1;min-width:0}
+.gtabs a{flex:none;color:#fff;opacity:.85;text-decoration:none;font-size:14px;font-weight:700;padding:16px 12px 13px;border-bottom:3px solid transparent;white-space:nowrap}
+.gtabs a:hover{opacity:1;border-bottom-color:rgba(255,255,255,.5)}
+.gtabs a[aria-current=page]{opacity:1;border-bottom-color:#fff}
+header.band{padding-top:clamp(24px,3.5vw,48px)}
+@media(max-width:600px){.gnav .in{gap:0;padding-top:10px}.gtabs{flex-basis:100%;overflow-x:auto}.gtabs a{padding:10px 10px 9px}}
+nav.gnav a{border:0;border-radius:0;background:none}
+nav.gnav a.gbrand{padding:0}
+nav.gnav .gtabs a{padding:16px 12px 13px;border-bottom:3px solid transparent}
+nav.gnav .gtabs a[aria-current=page]{border-bottom-color:#fff}
+@media(max-width:600px){nav.gnav .gtabs a{padding:10px 10px 9px}}
+.cf{max-width:40em;display:grid;gap:18px}
+.cfr label{display:block;font-weight:700;margin-bottom:6px}
+.cfr small{font-weight:500;color:var(--mute)}
+.cfr small.rq{display:inline-block;margin-left:6px;padding:0 8px;border-radius:99px;background:var(--zone);color:#fff;font-size:12px}
+.cf input,.cf select,.cf textarea{width:100%;min-height:44px;padding:10px 12px;border:1.5px solid var(--rule);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;font-size:16px}
+.cf textarea{resize:vertical;line-height:1.6}
+.cf input:focus-visible,.cf select:focus-visible,.cf textarea:focus-visible{border-color:var(--feat);outline:3px solid color-mix(in srgb,var(--feat) 35%,transparent);outline-offset:0}
+.cf [aria-invalid=true]{border-color:var(--zone)}
+.cfe{margin:6px 0 0;color:var(--zone);font-size:14px;font-weight:700}
+.cfe:empty{display:none}
+.cfhp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.cfp{margin:0;font-size:14px;color:var(--mute)}
+.cfn{margin:0;padding:12px 16px;border-radius:8px;background:var(--soft);border:1px solid var(--rule);font-weight:700}
+.cfb{justify-self:start;min-height:48px;padding:0 32px;border:0;border-radius:99px;background:var(--feat);color:#fff;font:inherit;font-size:16px;font-weight:700;cursor:pointer}
+.cfb:disabled{opacity:.45;cursor:not-allowed}
+.cfs{margin:0;font-weight:700}
+.cfs:empty{display:none}
+.cfs.ok{color:var(--feat)}
+.cfs.ng{color:var(--zone)}

@@ -1,0 +1,41 @@
+/* vizmock.com の入り口・プロフィール・お問い合わせ用（site.css の上に重ねる） */
+.vm-sub{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 0;padding:0;list-style:none}
+.vm-sub a{display:inline-block;padding:4px 10px;border:1px solid var(--rule);border-radius:99px;font-size:13px;color:inherit;text-decoration:none;background:var(--soft)}
+.vm-sub a:hover{border-color:var(--ink)}
+.vm-lead{font-size:clamp(20px,2.6vw,26px);font-weight:900;margin:0 0 8px}
+.vm-me{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px 24px;align-items:center}
+.vm-av{width:96px;height:96px;flex:none}
+.vm-me h2{margin:0 0 2px}.vm-me p{margin:0}
+.vm-role{color:var(--mute);font-weight:500}
+.vm-facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(14em,100%),1fr));gap:12px;margin:0;padding:0;list-style:none}
+.vm-facts li{padding:14px 16px;border:1px solid var(--rule);border-radius:10px;background:var(--bg)}
+.vm-facts b{display:block;font-size:13px;color:var(--mute);font-weight:500}
+.vm-facts span{font-size:18px;font-weight:900}
+.vm-more{font-weight:700;color:var(--feat)}
+@media(max-width:600px){.vm-me{grid-template-columns:minmax(0,1fr)}.vm-av{width:80px;height:80px}}
+
+/* 公開しているものの一覧（ストア風） */
+.vm-h3{font-size:20px;font-weight:900;color:var(--ink);margin:36px 0 6px}
+.vm-apps{list-style:none;margin:0;padding:0}
+.vm-app{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--rule)}
+.vm-app:last-child{border-bottom:0}
+.vm-app-ic{display:block;line-height:0}
+.vm-aic{width:76px;height:76px;border-radius:18px;box-shadow:0 1px 2px rgba(0,0,0,.12),0 4px 12px rgba(0,0,0,.08)}
+.vm-app-tx{display:flex;flex-direction:column;gap:2px;min-width:0}
+.vm-app-tx a{color:inherit;text-decoration:none}.vm-app-tx a:hover b{text-decoration:underline}
+.vm-app-tx b{font-size:18px;font-weight:900}
+.vm-app-tx span{color:var(--mute);font-size:15px}
+.vm-app-tx small{color:var(--mute);font-size:12px}
+.vm-get{display:inline-flex;align-items:center;justify-content:center;min-width:72px;min-height:36px;padding:0 18px;border-radius:99px;background:color-mix(in srgb,var(--feat) 12%,var(--bg));color:var(--feat);font-weight:900;font-size:15px;text-decoration:none;white-space:nowrap}
+a.vm-get:hover{background:var(--feat);color:#fff}
+.vm-get.soon{background:var(--soft);color:var(--mute);font-size:13px;font-weight:700;border:1px solid var(--rule)}
+.vm-feat{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:24px;padding:clamp(22px,3vw,36px);border-radius:22px;color:#fff;background:linear-gradient(135deg,#1c58e6,#0b2c86);box-shadow:0 10px 30px rgba(12,46,138,.25)}
+.vm-feat-tx small{display:block;font-size:13px;font-weight:700;letter-spacing:.02em;opacity:.8}
+.vm-feat h3{margin:4px 0 8px;font-size:clamp(24px,3.2vw,34px);font-weight:900;color:#fff}
+.vm-feat p{margin:0 0 12px;max-width:34em;opacity:.92}
+.vm-feat-ic{width:clamp(110px,16vw,168px);height:auto;border-radius:clamp(26px,3.6vw,38px);box-shadow:0 8px 24px rgba(0,0,0,.3)}
+.vm-sub.on-dark a{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.35);color:#fff}
+.vm-sub.on-dark a:hover{background:rgba(255,255,255,.22)}
+.vm-get.big{margin-top:16px;min-height:44px;padding:0 30px;font-size:16px;background:#fff;color:#1240b8}
+.vm-feat a.vm-get.big:hover{background:#e8efff;color:#1240b8}
+@media(max-width:600px){.vm-feat{grid-template-columns:minmax(0,1fr)}.vm-feat-ic{order:-1;width:96px;border-radius:22px}.vm-aic{width:64px;height:64px;border-radius:15px}.vm-app{gap:12px}}

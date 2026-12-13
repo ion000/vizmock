@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- vizmock.com 全体のサイトマップ。各サイトのページは、それぞれのリポジトリのサイトマップに書く -->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://vizmock.com/sitemap-top.xml</loc></sitemap>
+  <sitemap><loc>https://vizmock.com/kikakousa/sitemap.xml</loc></sitemap>
+</sitemapindex>
