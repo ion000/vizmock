@@ -38,4 +38,10 @@ a.vm-get:hover{background:var(--feat);color:#fff}
 .vm-sub.on-dark a:hover{background:rgba(255,255,255,.22)}
 .vm-get.big{margin-top:16px;min-height:44px;padding:0 30px;font-size:16px;background:#fff;color:#1240b8}
 .vm-feat a.vm-get.big:hover{background:#e8efff;color:#1240b8}
+/* 注目の欄を2つ並べる（幅が足りなければ縦に積む） */
+.vm-feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,26em),1fr));gap:16px}
+.vm-feats .vm-feat-ic{width:clamp(96px,10vw,128px);border-radius:clamp(22px,2.4vw,30px)}
+.vm-feat.ra{background:linear-gradient(135deg,#1f8fa0,#0f3b4a);box-shadow:0 10px 30px rgba(15,59,74,.25)}
+.vm-feat.ra .vm-get.big{color:#0f3b4a}
+.vm-feat.ra a.vm-get.big:hover{background:#e3f3f5;color:#0f3b4a}
 @media(max-width:600px){.vm-feat{grid-template-columns:minmax(0,1fr)}.vm-feat-ic{order:-1;width:96px;border-radius:22px}.vm-aic{width:64px;height:64px;border-radius:15px}.vm-app{gap:12px}}
