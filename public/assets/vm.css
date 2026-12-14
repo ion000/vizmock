@@ -45,3 +45,6 @@ a.vm-get:hover{background:var(--feat);color:#fff}
 .vm-feat.ra .vm-get.big{color:#0f3b4a}
 .vm-feat.ra a.vm-get.big:hover{background:#e3f3f5;color:#0f3b4a}
 @media(max-width:600px){.vm-feat{grid-template-columns:minmax(0,1fr)}.vm-feat-ic{order:-1;width:96px;border-radius:22px}.vm-aic{width:64px;height:64px;border-radius:15px}.vm-app{gap:12px}}
+.vm-feat.mc{background:linear-gradient(135deg,#55667a,#1f2a37);box-shadow:0 10px 30px rgba(31,42,55,.25)}
+.vm-feat.mc .vm-get.big{color:#1f2a37}
+.vm-feat.mc a.vm-get.big:hover{background:#eef1f5;color:#1f2a37}

@@ -3,7 +3,7 @@
 {
 const fm=document.getElementById('cf'),bt=document.getElementById('cfb'),st=document.getElementById('cfs'),id=fm.dataset.id.trim();
 // ?site=kikakousa のように来たら、どのサイトについてかを選んでおく
-{const m={kikakousa:0,arasa:1}[new URLSearchParams(location.search).get('site')];if(m!=null)document.getElementById('cf-site').selectedIndex=m}
+{const m={kikakousa:0,arasa:1,machining:2}[new URLSearchParams(location.search).get('site')];if(m!=null)document.getElementById('cf-site').selectedIndex=m}
 if(!id){document.getElementById('cfoff').hidden=false;bt.disabled=true}
 const chk=[['cf-mail','cf-mail-e',el=>!el.value.trim()?'メールアドレスを入力してください。':el.validity.typeMismatch?'メールアドレスの形を確かめてください（例：name@example.com）。':''],['cf-msg','cf-msg-e',el=>!el.value.trim()?'内容を入力してください。':'']];
 const valid=()=>{let first=null;for(const[i,e,fn]of chk){const el=document.getElementById(i),m=fn(el);document.getElementById(e).textContent=m;el.setAttribute('aria-invalid',m?'true':'false');if(m&&!first)first=el}if(first)first.focus();return!first};

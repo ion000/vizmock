@@ -30,6 +30,7 @@ nav a.pg{background:#fff;color:var(--band);border-color:#fff;font-weight:700}
 .gnav{background:color-mix(in srgb,var(--band) 72%,#000);color:#fff;padding-inline:max(5vw,16px)}
 .gnav .in{display:flex;align-items:center;gap:8px 24px;flex-wrap:wrap;min-height:56px}
 .gbrand{color:#fff;text-decoration:none;font-weight:900;font-size:16px;white-space:nowrap}
+.gbrand .vz span{color:#8fb3ff}.gbrand .gsep{margin:0 .45em;opacity:.6;font-weight:700}
 .gtabs{display:flex;gap:4px;flex:1;min-width:0}
 .gtabs a{flex:none;color:#fff;opacity:.85;text-decoration:none;font-size:14px;font-weight:700;padding:16px 12px 13px;border-bottom:3px solid transparent;white-space:nowrap}
 .gtabs a:hover{opacity:1;border-bottom-color:rgba(255,255,255,.5)}
