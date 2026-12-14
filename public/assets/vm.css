@@ -48,3 +48,25 @@ a.vm-get:hover{background:var(--feat);color:#fff}
 .vm-feat.mc{background:linear-gradient(135deg,#55667a,#1f2a37);box-shadow:0 10px 30px rgba(31,42,55,.25)}
 .vm-feat.mc .vm-get.big{color:#1f2a37}
 .vm-feat.mc a.vm-get.big:hover{background:#eef1f5;color:#1f2a37}
+/* 公開しているもの：カードを小さめにし、題名は1行、カード全体をリンクにする（題名のリンクを広げ、ページのリンクだけ上に重ねる） */
+.vm-feats{grid-template-columns:repeat(auto-fit,minmax(min(100%,20em),1fr));gap:14px}
+.vm-feats .vm-feat{position:relative;gap:14px;padding:clamp(16px,1.8vw,22px);border-radius:18px;box-shadow:0 6px 18px rgba(0,0,0,.18);transition:transform .15s,box-shadow .15s}
+.vm-feats .vm-feat:hover{transform:translateY(-2px);box-shadow:0 10px 26px rgba(0,0,0,.26)}
+.vm-feats .vm-feat:has(.vm-feat-link:focus-visible){outline:3px solid var(--feat);outline-offset:3px}
+.vm-feats .vm-feat{align-items:stretch}
+/* 中身は上にそろえ、「開く」はカードの下にそろえる。題名はカードの幅に合わせて文字を小さくし、1行に全部出す */
+.vm-feats .vm-feat-tx{display:flex;flex-direction:column;align-items:flex-start;container-type:inline-size}
+.vm-feats .vm-feat h3{margin:0 0 6px;font-size:min(21px,calc(100cqi / 11.6));white-space:nowrap}
+.vm-feats .vm-get.big{margin-top:auto}.vm-feats .vm-sub{margin-bottom:12px}
+.vm-feat-link{color:inherit;text-decoration:none;outline:0}
+.vm-feat-link::after{content:"";position:absolute;inset:0;border-radius:inherit}
+.vm-feats .vm-feat p{margin:0 0 10px;font-size:14px;line-height:1.65;opacity:1;color:rgba(255,255,255,.92)}
+.vm-feats .vm-sub{position:relative;z-index:1}
+.vm-feats .vm-sub a{font-size:12px;padding:3px 9px}
+.vm-feats .vm-feat-ic{width:clamp(64px,6vw,80px);border-radius:clamp(15px,1.4vw,19px);box-shadow:0 4px 14px rgba(0,0,0,.28);align-self:start}
+.vm-feats .vm-get.big{min-height:34px;padding:0 20px;font-size:14px}
+.vm-feats .vm-feat:hover .vm-get.big{background:#e8efff}
+.vm-feats .vm-feat.ra:hover .vm-get.big{background:#e3f3f5}
+.vm-feats .vm-feat.mc:hover .vm-get.big{background:#eef1f5}
+@media(max-width:600px){.vm-feats .vm-feat{grid-template-columns:minmax(0,1fr) auto}.vm-feats .vm-feat-ic{order:0;width:52px;border-radius:13px}}
+@media(prefers-reduced-motion:reduce){.vm-feats .vm-feat,.vm-feats .vm-feat:hover{transition:none;transform:none}}
