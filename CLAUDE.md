@@ -25,7 +25,7 @@
 - `public/profile/index.html` プロフィール
 - `public/contact/index.html` お問い合わせ（全サイト共通の窓口）。Formspree に送信する。フォームIDは `form#cf` の `data-id`（`xbgydabq`、送り先は vizmock 用の Gmail）。件名は「【vizmock】サイト名：種類」。各サイトからは `/contact/?site=kikakousa` のように来ると、「どのサイトについて」を選んだ状態で開く（`assets/contact.js` の対応表）
 - `public/404.html` どのサイトにも当てはまらない URL の 404
-- `public/sitemap.xml` 全体のサイトマップ（索引）。入り口のページは `sitemap-top.xml`、図鑑は `/kikakousa/sitemap.xml`（図鑑のリポジトリが持つ）。サイトマップを持たないサイト（表面粗さの決め方・機械加工ビジュアル図鑑）は `sitemap-top.xml` に書く
+- `public/sitemap.xml` 全体のサイトマップ（索引）。入り口のページは `sitemap-top.xml`、図鑑は `/kikakousa/sitemap.xml`（図鑑のリポジトリが持つ）。サイトマップを持たないサイト（表面粗さNAVI・機械加工ビジュアル図鑑）は `sitemap-top.xml` に書く
 - `public/assets/site.css` 図鑑の `style.css` から、ここのページで使うルールだけを写したもの。`public/assets/vm.css` 入り口らしい見た目（一覧・アイコンなど）
 - `public/favicon.svg`・`public/og.jpg`（SNS で共有したときの画像、1200×630）
 
