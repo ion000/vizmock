@@ -70,3 +70,50 @@ a.vm-get:hover{background:var(--feat);color:#fff}
 .vm-feats .vm-feat.mc:hover .vm-get.big{background:#eef1f5}
 @media(max-width:600px){.vm-feats .vm-feat{grid-template-columns:minmax(0,1fr) auto}.vm-feats .vm-feat-ic{order:0;width:52px;border-radius:13px}}
 @media(prefers-reduced-motion:reduce){.vm-feats .vm-feat,.vm-feats .vm-feat:hover{transition:none;transform:none}}
+
+/* 入り口のいちばん上：方眼の上の動く図（絵は hero.js） */
+.gnav:has(+.vh){background:#081638}
+header.band.vh{background-color:#0a1c47;background-image:linear-gradient(rgba(143,179,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(143,179,255,.07) 1px,transparent 1px);background-size:28px 28px;padding-block:clamp(28px,4vw,52px) clamp(22px,3vw,36px)}
+.vh .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.vh h1{font-size:clamp(38px,5.6vw,72px);line-height:1.14;margin:0 0 18px;text-wrap:nowrap}
+.vh-tx p{max-width:30em;color:#d3dfff;opacity:1}
+#hs{display:block;width:100%;height:auto;aspect-ratio:612/375}
+#hs text{fill:#cfdcff;stroke:none;font-size:17px;font-weight:700}
+#hs .sm{fill:#fff;font-size:18px}#hs .vd{fill:#fff;font-size:20px;font-weight:900}
+#hs .th{stroke:#8fb3ff;stroke-width:1.4;fill:none}#hs .ce{stroke:#8fb3ff;stroke-width:1.6;stroke-dasharray:18 4 3 4}
+#hs .ou{fill:none;stroke:#fff;stroke-width:3.4;stroke-linejoin:round}#hs .sy{fill:none;stroke:#fff;stroke-width:2.2;stroke-linejoin:round}
+#hs .zo{fill:rgba(255,138,102,.22);stroke:#ff8a66;stroke-width:1.8;stroke-dasharray:7 5}
+#hs .ok rect{fill:#159a52}#hs .ng rect{fill:#d93025}
+.vh-st{display:flex;gap:8px;margin-top:10px}
+.vh-st button{position:relative;flex:1;min-height:44px;padding:0 4px;border:0;border-top:3px solid rgba(255,255,255,.22);background:none;color:#a9bdf0;font:inherit;font-size:15px;font-weight:700;text-align:left;cursor:pointer}
+.vh-st button::before{content:"";position:absolute;left:0;right:0;top:-3px;height:3px;background:#ffb547;transform-origin:left;transform:scaleX(var(--p,0))}
+.vh-st button:hover,.vh-st button[aria-current=step]{color:#fff}
+.vh-st #hp{flex:none;width:44px;border-top-color:transparent;text-align:center;font-size:13px}.vh-st #hp::before{display:none}
+.vh-cp{display:grid}
+.vh-cp p{grid-area:1/1;margin:0;max-width:none;font-size:15px;visibility:hidden}.vh-cp p.on{visibility:visible}
+.vh-cp a{display:inline-block;margin-left:.6em;color:#ffcf8a;font-weight:700}
+@media(max-width:860px){.vh .in{grid-template-columns:minmax(0,1fr);gap:18px}.vh h1{margin-bottom:12px}.vh-tx p{max-width:44em}.vh-fig{width:100%;max-width:600px}}
+@media(max-width:600px){.vh-cp a{display:block;width:fit-content;margin-left:0}.vh-tx p{font-size:15px}#hs text{font-size:22px}#hs .sm{font-size:22px}#hs .vd{font-size:23px}}
+
+/* 近日公開のもの（まだ開けないので、カードより控えめな帯） */
+.vm-soon{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:14px;margin-top:14px;padding:12px clamp(14px,1.8vw,22px) 12px 14px;border:1.5px dashed var(--rule);border-radius:18px}
+.vm-soon .vm-aic{width:48px;height:48px;border-radius:12px;box-shadow:none}
+.vm-soon b{display:block;font-weight:900}.vm-soon div span{display:block;font-size:14px;color:var(--mute);line-height:1.5}
+
+/* カードの図の動き：乗せている間はくり返し、指の画面では見えたときに1回（hero.js が .play を付ける） */
+.k-w,.m-c{transform-box:fill-box;transform-origin:center}.m-c{transform-origin:left bottom}
+@keyframes kw{0%,100%{transform:none}30%{transform:scaleY(-.9)}65%{transform:scaleY(1.5)}}
+@keyframes ku{0%,100%{transform:none}50%{transform:translateY(-3px)}}
+@keyframes kd{0%,100%{transform:none}50%{transform:translateY(3px)}}
+@keyframes rl{from{stroke-dasharray:0 1}70%,to{stroke-dasharray:1 0}}
+@keyframes mf{to{transform:translateY(7px)}}
+@keyframes mc{from{transform:scale(.3);opacity:0}30%{opacity:1}to{transform:translate(5px,-6px) scale(1.1);opacity:0}}
+@media(prefers-reduced-motion:no-preference){
+.vm-feat:is(:hover,:focus-within,.play) .k-w{animation:kw 1.8s ease-in-out infinite}
+.vm-feat:is(:hover,:focus-within,.play) .k-u{animation:ku 1.8s ease-in-out infinite}
+.vm-feat:is(:hover,:focus-within,.play) .k-d{animation:kd 1.8s ease-in-out infinite}
+.vm-feat:is(:hover,:focus-within,.play) .r-l{animation:rl 1.8s ease-out infinite}
+.vm-feat:is(:hover,:focus-within,.play) .m-f{animation:mf .35s linear infinite}
+.vm-feat:is(:hover,:focus-within,.play) .m-c{animation:mc .6s ease-out infinite}
+.vm-feat.play :is(.k-w,.k-u,.k-d,.r-l){animation-iteration-count:1}.vm-feat.play .m-f{animation-iteration-count:6}.vm-feat.play .m-c{animation-iteration-count:3}
+}

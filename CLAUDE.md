@@ -15,13 +15,13 @@
 
 - ルートは、同じホスト名のカスタムドメインより優先される（Cloudflare のドキュメント「Routes」）。なので、入り口はカスタムドメイン、各サイトはルートでつなぐ。
 - Worker は URL のパスをそのまま受け取る。各サイトのリポジトリでは、公開するファイルを `kikakousa/` のようにサイトの名前のフォルダに入れる。
-- ツールを足すときは、新しいリポジトリと Worker を作ってルート `vizmock.com/<名前>*` をつなぎ、入り口とプロフィールの一覧・上のナビ・`public/sitemap.xml` に足す。
+- ツールを足すときは、新しいリポジトリと Worker を作ってルート `vizmock.com/<名前>*` をつなぎ、入り口のカードとプロフィールの一覧・上のナビ・`public/sitemap.xml` に足す。
 
 ## 構成
 
 公開するのは `public/` の中身だけ（`wrangler.jsonc` の `assets.directory`）。ビルドはない。
 
-- `public/index.html` 入り口（公開しているものの一覧、このサイトについて、つくっている人）
+- `public/index.html` 入り口（動く図、公開しているもの、このサイトについて、つくっている人）。いちばん上の動く図は `assets/hero.js` が `svg#hs` に描く：1本の段付き軸が「図面 → 加工 → 粗さ → 公差」と進む。Ra の記号と円筒度の枠は図面の場面で出し、粗さ・公差の場面でも同じ場所に残す。絵は時刻 t だけで決まる（`draw(t)`、場面の始まりは `T`、止めて見せる時刻は `STILL`）。「動きを減らす」設定の人には止めて見せる。カードの図の動きは `vm.css`（乗せたとき・指の画面では見えたときに1回）。まだ公開していないものは、カードの下の帯（`.vm-soon`）に出す
 - `public/profile/index.html` プロフィール
 - `public/contact/index.html` お問い合わせ（全サイト共通の窓口）。Formspree に送信する。フォームIDは `form#cf` の `data-id`（`xbgydabq`、送り先は vizmock 用の Gmail）。件名は「【vizmock】サイト名：種類」。各サイトからは `/contact/?site=kikakousa` のように来ると、「どのサイトについて」を選んだ状態で開く（`assets/contact.js` の対応表）
 - `public/404.html` どのサイトにも当てはまらない URL の 404
