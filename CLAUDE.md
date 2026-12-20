@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-`https://vizmock.com/` の入り口のリポジトリ（静的サイト、Cloudflare Workers）。著作権表示は「Kazuki Suzawa」（All rights reserved）。
+`https://vizmock.com/` の入り口のリポジトリ（静的サイト、Cloudflare Workers）。著作権表示は「vizmock」（All rights reserved）。
 
 ## vizmock.com の分け方
 

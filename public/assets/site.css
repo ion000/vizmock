@@ -1,4 +1,4 @@
-/* vizmock  © 2026 Kazuki Suzawa. All rights reserved. */
+/* vizmock  © 2026 vizmock. All rights reserved. */
 /* 図鑑（kikakousa）の style.css から、このリポジトリのページで使うルールだけを写したもの */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1215);--ink:light-dark(#15181c,#e7eaee);--mute:light-dark(#5a626c,#9aa3ad);--rule:light-dark(#d5d9de,#2c333b);--part:light-dark(#e9ecf0,#232a32);--feat:light-dark(#1450d8,#6e9bff);--zone:light-dark(#e2401c,#ff6c47);--zt:color-mix(in srgb,var(--zone) 20%,transparent);--band:light-dark(#1450d8,#0c2e7a);--soft:light-dark(#f3f5f8,#161b21);--c2:light-dark(#0b8f80,#3fd1bf);--c3:light-dark(#8a3ffc,#b98cff)}
 :root[data-theme=light]{color-scheme:light}

@@ -1,4 +1,4 @@
-/* vizmock  © 2026 Kazuki Suzawa. All rights reserved. */
+/* vizmock  © 2026 vizmock. All rights reserved. */
 /* お問い合わせ: Formspree へ送信する */
 {
 const fm=document.getElementById('cf'),bt=document.getElementById('cfb'),st=document.getElementById('cfs'),id=fm.dataset.id.trim();

@@ -1,4 +1,4 @@
-/* vizmock  © 2026 Kazuki Suzawa. All rights reserved. */
+/* vizmock  © 2026 vizmock. All rights reserved. */
 /* 入り口のいちばん上の動く図：1本の段付き軸が「図面 → 加工 → 粗さ → 公差」と進む。
    絵はすべて時刻 t（秒）だけで決まる（draw(t)）。止める・場面へ飛ぶは t を変えるだけ。 */
 {

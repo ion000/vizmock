@@ -7,4 +7,4 @@
 - 幾何公差ビジュアル図鑑 — <https://vizmock.com/kikakousa/>
 - 表面粗さNAVI — <https://vizmock.com/arasa/>
 
-© 2026 Kazuki Suzawa. All rights reserved.
+© 2026 vizmock. All rights reserved.
