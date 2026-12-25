@@ -12,6 +12,7 @@
 | `ion000/kikakousa` | `vizmock.com/kikakousa/*` | `kikakousa` | ルート `vizmock.com/kikakousa*` |
 | `ion000/arasa` | `vizmock.com/arasa/*` | `arasa` | ルート `vizmock.com/arasa*` |
 | `ion000/machining` | `vizmock.com/machining/*` | `machining` | ルート `vizmock.com/machining*` |
+| `ion000/kyousou`（隠しページ） | `vizmock.com/kyousou/*` | `kyousou` | ルート `vizmock.com/kyousou*` |
 
 - ルートは、同じホスト名のカスタムドメインより優先される（Cloudflare のドキュメント「Routes」）。なので、入り口はカスタムドメイン、各サイトはルートでつなぐ。
 - Worker は URL のパスをそのまま受け取る。各サイトのリポジトリでは、公開するファイルを `kikakousa/` のようにサイトの名前のフォルダに入れる。
@@ -22,6 +23,7 @@
 公開するのは `public/` の中身だけ（`wrangler.jsonc` の `assets.directory`）。ビルドはない。
 
 - `public/index.html` 入り口（動く図、公開しているもの、このサイトについて、つくっている人）。いちばん上の動く図は `assets/hero.js` が `svg#hs` に描く：1本の段付き軸が「図面 → 加工 → 粗さ → 公差」と進む。Ra の記号と円筒度の枠は図面の場面で出し、粗さ・公差の場面でも同じ場所に残す。絵は時刻 t だけで決まる（`draw(t)`、場面の始まりは `T`、止めて見せる時刻は `STILL`）。「動きを減らす」設定の人には止めて見せる。カードの図の動きは `vm.css`（乗せたとき・指の画面では見えたときに1回）。まだ公開していないものは、カードの下の帯（`.vm-soon`）に出す
+- `public/assets/door.js`・`door.css` ゲーム「響層」（`/kyousou/`）への隠し入口。動く図のボタンを決まった順（`SEQ`）に押すと、2枚目の図面が開き、鳴らすと響層へ移る。動く図の右下の表題欄（`#tb`）が手がかり。一度開けた人には、一覧の下に帯（`#k3`）が出る（`localStorage` の `vizmock.sheet2`）。隠しページなので、ナビ・一覧・サイトマップ・プロフィールには載せない。`kyousou-wide.jpg`・`kyousou-tall.jpg` は響層の題名画面の絵
 - `public/profile/index.html` プロフィール
 - `public/contact/index.html` お問い合わせ（全サイト共通の窓口）。Formspree に送信する。フォームIDは `form#cf` の `data-id`（`xbgydabq`、送り先は vizmock 用の Gmail）。件名は「【vizmock】サイト名：種類」。各サイトからは `/contact/?site=kikakousa` のように来ると、「どのサイトについて」を選んだ状態で開く（`assets/contact.js` の対応表）
 - `public/404.html` どのサイトにも当てはまらない URL の 404
